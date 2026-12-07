@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mlambo-desk",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./web/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "mlambo-desk",
+      "database_id": "958ad0f3-10d3-422f-9a18-6ef2eb5d7ace",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
